@@ -158,3 +158,13 @@ pre code { background: none; padding: 0; }
 .pub-img.figure-unavailable img { display: none; }
 .pub-img.figure-unavailable .pub-figure-fallback { display: block; }
 @media (max-width: 600px) { .pub-img { width: 100%; max-width: 340px; } }
+
+/* Profile portrait */
+.intro { display:grid; grid-template-columns:minmax(0,1fr) 156px; gap:1.65rem; align-items:center; }
+.intro-copy { min-width:0; }
+.intro-portrait { width:100%; margin:0; }
+.intro-portrait img { display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--border); background:#fff; }
+@media(max-width:600px) {
+  .intro { grid-template-columns:1fr; gap:1rem; }
+  .intro-portrait { grid-row:1; width:128px; }
+}

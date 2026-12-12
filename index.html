@@ -175,6 +175,16 @@ pre code { background: none; padding: 0; }
 .cv-award-name { font-weight:500; }
 .cv-award-org { display:block; color:var(--muted); font-size:.8rem; }
 @media(max-width:600px) { .cv-entry { flex-direction:column; gap:.25rem; } .cv-date { white-space:normal; } .cv-award { grid-template-columns:70px minmax(0,1fr); gap:.5rem; } }
+
+/* Profile portrait */
+.intro { display:grid; grid-template-columns:minmax(0,1fr) 156px; gap:1.65rem; align-items:center; }
+.intro-copy { min-width:0; }
+.intro-portrait { width:100%; margin:0; }
+.intro-portrait img { display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--border); background:#fff; }
+@media(max-width:600px) {
+  .intro { grid-template-columns:1fr; gap:1rem; }
+  .intro-portrait { grid-row:1; width:128px; }
+}
 </style></head>
 <body>
   <main><div class="wrap">
@@ -185,6 +195,7 @@ pre code { background: none; padding: 0; }
     </header>
 
     <section class="intro">
+      <div class="intro-copy">
       <p>Hi! I'm <strong>Yemo Koo</strong>, an AI researcher interested in multimodal agents, continual learning, and embodied intelligence. My research explores systems that learn, adapt, and recover from unexpected situations.</p>
       <p>Starting in March 2027, I will join the MIIL lab at Korea University as a student in the integrated M.S.–Ph.D. program, under the supervision of Prof. Paul Hongsuck Seo.</p>
       <div class="links">
@@ -195,6 +206,8 @@ pre code { background: none; padding: 0; }
         
         
       </div>
+          </div>
+      <figure class="intro-portrait"><img src="/assets/images/yemokoo-profile.webp" alt="Portrait of Yemo Koo" width="308" height="350"></figure>
     </section>
 
     <section id="news"><h2>News</h2><div class="news-item"><span class="news-date">Dec 2026</span><span>Presented AndroidFlux at the NeurIPS 2026 AgenticOS Workshop in Sydney, Australia.</span></div><div class="news-item"><span class="news-date">Sep 2026</span><span>AndroidFlux was accepted to the NeurIPS 2026 AgenticOS Workshop.</span></div><div class="news-item"><span class="news-date">Mar 2026</span><span>Presented SCoPE VLM at EACL 2026 (Main Conference) in Rabat, Morocco.</span></div></section>
