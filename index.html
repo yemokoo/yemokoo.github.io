@@ -161,6 +161,20 @@ pre code { background: none; padding: 0; }
 .pub-img.figure-unavailable img { display: none; }
 .pub-img.figure-unavailable .pub-figure-fallback { display: block; }
 @media (max-width: 600px) { .pub-img { width: 100%; max-width: 340px; } }
+
+/* Academic CV sections */
+.cv-entry { display:flex; justify-content:space-between; align-items:baseline; gap:1.25rem; padding:.65rem 0; }
+.cv-entry-main { flex:1; min-width:0; }
+.cv-title { font-weight:700; font-size:1rem; line-height:1.45; }
+.cv-subtitle { font-size:.88rem; color:var(--muted); margin-top:.15rem; }
+.cv-date { color:var(--muted); font-size:.82rem; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.cv-details { font-size:.86rem; margin:.35rem 0 0; padding-left:1.15rem; }
+.cv-details li { margin:.13rem 0; }
+.cv-heading { font-size:.9rem; font-weight:700; margin:.8rem 0 .35rem; color:var(--text); }
+.cv-award { display:grid; grid-template-columns:76px minmax(0,1fr); gap:.75rem; align-items:baseline; padding:.27rem 0; font-size:.88rem; }
+.cv-award-name { font-weight:500; }
+.cv-award-org { display:block; color:var(--muted); font-size:.8rem; }
+@media(max-width:600px) { .cv-entry { flex-direction:column; gap:.25rem; } .cv-date { white-space:normal; } .cv-award { grid-template-columns:70px minmax(0,1fr); gap:.5rem; } }
 </style></head>
 <body>
   <main><div class="wrap">
@@ -192,6 +206,36 @@ pre code { background: none; padding: 0; }
 <div class="pub highlight"><div class="pub-info"><div class="pub-title">AndroidFlux: Evaluating and Reward Modeling Failure Recovery Capabilities in Mobile Use Multimodal Agents</div><div class="pub-authors">Gyubeum Lim, <span class="me">Yemo Koo</span>, Ghunwoo Jang, Zsolt Kira</div><div class="pub-venue"><em>NeurIPS 2026 AgenticOS Workshop</em>, 2026 (Poster, Sydney, Australia)</div><div class="pub-links"><a href="https://arxiv.org/abs/2610.34384">Paper</a></div></div><div class="pub-img"><a href="https://arxiv.org/abs/2610.34384" aria-label="Read androidflux paper"><img src="https://arxiv.org/html/2610.34384v1/androidflux_main_svg-tex.svg" alt="androidflux overview figure" loading="lazy" onerror="this.closest('.pub-img').classList.add('figure-unavailable')"><span class="pub-figure-fallback">View figure in paper</span></a></div></div>
 <div class="pub highlight"><div class="pub-info"><div class="pub-title">SCoPE VLM: Selective Context Processing for Efficient Document Navigation in Vision-Language Models</div><div class="pub-authors">Gyubeum Lim, <span class="me">Yemo Koo</span>, Vijay Krishna Madisetti</div><div class="pub-venue"><em>EACL 2026 (Main Conference)</em>, 2026 (Poster)</div><div class="pub-links"><a href="https://arxiv.org/abs/2510.21850">Paper</a><a href="https://aclanthology.org/2026.eacl-long.6/">ACL Anthology</a></div></div><div class="pub-img"><a href="https://arxiv.org/abs/2510.21850" aria-label="Read scope-vlm paper"><img src="https://arxiv.org/html/2510.21850v2/chain_of_scroll.png" alt="scope-vlm overview figure" loading="lazy" onerror="this.closest('.pub-img').classList.add('figure-unavailable')"><span class="pub-figure-fallback">View figure in paper</span></a></div></div>
 </div>
+    </section>
+
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="cv-entry"><div class="cv-entry-main"><div class="cv-title">Korea University</div><div class="cv-subtitle">Integrated M.S.–Ph.D. program, MIIL Lab</div><ul class="cv-details"><li>Advisor: Prof. Paul Hongsuck Seo</li></ul></div><div class="cv-date">Mar 2027 (expected)</div></div>
+      <div class="cv-entry"><div class="cv-entry-main"><div class="cv-title">Konkuk University</div><div class="cv-subtitle">B.S. in Smart Vehicle Engineering, Minor in Artificial Intelligence</div><ul class="cv-details"><li>Overall GPA: 4.37 / 4.5; Major GPA: 4.42 / 4.5</li></ul></div><div class="cv-date">Mar 2021 – Feb 2027 (expected)</div></div>
+    </section>
+    <section id="internships">
+      <h2>Research Internships</h2>
+      <div class="cv-entry"><div class="cv-entry-main"><div class="cv-title">Korea University</div><div class="cv-subtitle">Research Intern, Department of Computer Science and Engineering</div><ul class="cv-details"><li>Continual learning for large language models using mixture-of-experts architectures.</li><li>Benchmark design for evaluating robotic agents in real-world environments.</li></ul></div><div class="cv-date">Jan – Jul 2026</div></div>
+      <div class="cv-entry"><div class="cv-entry-main"><div class="cv-title">Konkuk University</div><div class="cv-subtitle">Research Intern, Department of Smart Vehicle Engineering</div><ul class="cv-details"><li>EV charging infrastructure optimization using genetic algorithms and trajectory-based demand simulation.</li><li>Synthetic tabular data generation and verification with GANs and LLMs.</li></ul></div><div class="cv-date">Jul 2024 – Dec 2025</div></div>
+    </section>
+    <section id="honors-awards">
+      <h2>Honors &amp; Awards</h2>
+      <h3 class="cv-heading">Awards</h3>
+      <div class="cv-award"><span class="cv-date">Jul 2026</span><div><span class="cv-award-name">President’s List, for Highest Academic Achievement</span><span class="cv-award-org">Konkuk University</span></div></div>
+      <div class="cv-award"><span class="cv-date">Aug 2025</span><div><span class="cv-award-name">President’s List, for Highest Academic Achievement</span><span class="cv-award-org">Konkuk University</span></div></div>
+      <div class="cv-award"><span class="cv-date">Feb 2025</span><div><span class="cv-award-name">Best Paper Presentation Award</span><span class="cv-award-org">The 92nd Conference of the Korean Society of Transportation</span></div></div>
+      <div class="cv-award"><span class="cv-date">Aug 2024</span><div><span class="cv-award-name">Dean’s List, for Academic Excellence</span><span class="cv-award-org">Konkuk University</span></div></div>
+      <h3 class="cv-heading">Honors &amp; Scholarships</h3>
+      <div class="cv-award"><span class="cv-date">Jul 2026</span><div><span class="cv-award-name">Extracurricular Excellence Scholarship</span><span class="cv-award-org">Konkuk University</span></div></div>
+      <div class="cv-award"><span class="cv-date">Aug 2025</span><div><span class="cv-award-name">Merit-based Scholarship</span><span class="cv-award-org">Konkuk University</span></div></div>
+      <div class="cv-award"><span class="cv-date">Aug 2025</span><div><span class="cv-award-name">Academic Innovation Scholarship</span><span class="cv-award-org">Konkuk University</span></div></div>
+      <div class="cv-award"><span class="cv-date">Jul 2025</span><div><span class="cv-award-name">Leadership Scholarship</span><span class="cv-award-org">Konkuk University</span></div></div>
+      <div class="cv-award"><span class="cv-date">Aug 2024</span><div><span class="cv-award-name">Merit-based Scholarship</span><span class="cv-award-org">Konkuk University</span></div></div>
+    </section>
+    <section id="extracurricular">
+      <h2>Extracurricular Activities</h2>
+      <div class="cv-entry"><div class="cv-entry-main"><div class="cv-title">Student Class Representative</div><div class="cv-subtitle">Konkuk University, Department of Smart Vehicle Engineering (3rd Year)</div><ul class="cv-details"><li>Facilitated communication between faculty and students.</li><li>Represented student interests in departmental meetings.</li></ul></div><div class="cv-date">Mar – Dec 2025</div></div>
     </section>
 
   </div></main>
