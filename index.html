@@ -152,7 +152,16 @@ pre code { background: none; padding: 0; }
 }
 .hl { background: var(--highlight); color: var(--text); padding: .05em .35em; border-radius: 4px; }
 
-.hero{position:relative}.hero-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 clamp(46px,7vw,82px) 'Lora',Georgia,serif;font-variant:small-caps;color:var(--accent);margin:0;pointer-events:none}.hero-fallback.canvas-ready{display:none}@media(max-width:600px){.hero-fallback{font-size:40px}}</style></head>
+.hero{position:relative}.hero-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 clamp(46px,7vw,82px) 'Lora',Georgia,serif;font-variant:small-caps;color:var(--accent);margin:0;pointer-events:none}.hero-fallback.canvas-ready{display:none}@media(max-width:600px){.hero-fallback{font-size:40px}}
+/* Publication figures: preserve the full diagram and place it on the right. */
+.pub-img { width: 245px; aspect-ratio: auto; mix-blend-mode: normal; background: transparent; border-radius: 6px; }
+.pub-img img { width: 100%; height: auto; max-height: 180px; object-fit: contain; }
+.pub-img a { display: block; }
+.pub-figure-fallback { display: none; padding: .65rem; text-align: center; font-size: .8rem; border: 1px solid var(--border); border-radius: 6px; }
+.pub-img.figure-unavailable img { display: none; }
+.pub-img.figure-unavailable .pub-figure-fallback { display: block; }
+@media (max-width: 600px) { .pub-img { width: 100%; max-width: 340px; } }
+</style></head>
 <body>
   <main><div class="wrap">
 
@@ -172,12 +181,15 @@ pre code { background: none; padding: 0; }
       </div>
     </section>
 
-    <section id="news"><h2>News</h2><div class="news-item"><span class="news-date">Sep 2026</span><span>AndroidFlux accepted to the NeurIPS 2026 AgenticOS Workshop.</span></div></section>
+    <section id="news"><h2>News</h2><div class="news-item"><span class="news-date">Dec 2026</span><span>Presented AndroidFlux at the NeurIPS 2026 AgenticOS Workshop in Sydney, Australia.</span></div><div class="news-item"><span class="news-date">Sep 2026</span><span>AndroidFlux was accepted to the NeurIPS 2026 AgenticOS Workshop.</span></div></section>
 
     <section>
       <h2 id="publications">Publications</h2>
       <p class="note">Selected research outputs are listed below.</p>
-      <div id="publication-list"><div class="pub highlight"><div class="pub-info"><div class="pub-title">AndroidFlux: Failure Recovery in Mobile-Use Multimodal Agents</div><div class="pub-authors">Yemo Koo, et al. <span class="note">(Complete author list to be added)</span></div><div class="pub-venue"><em>NeurIPS 2026 AgenticOS Workshop</em>, 2026</div></div></div></div>
+      <div id="publication-list">
+<div class="pub highlight"><div class="pub-info"><div class="pub-title">AndroidFlux: Evaluating and Reward Modeling Failure Recovery Capabilities in Mobile Use Multimodal Agents</div><div class="pub-authors">Gyubeum Lim, <span class="me">Yemo Koo</span>, Ghunwoo Jang, Zsolt Kira</div><div class="pub-venue"><em>NeurIPS 2026 AgenticOS Workshop</em>, 2026 (Poster, Sydney, Australia)</div><div class="pub-links"><a href="https://arxiv.org/abs/2610.34384">Paper</a></div></div><div class="pub-img"><a href="https://arxiv.org/abs/2610.34384" aria-label="Read androidflux paper"><img src="https://arxiv.org/html/2610.34384v1/androidflux_main_svg-tex.svg" alt="androidflux overview figure" loading="lazy" onerror="this.closest('.pub-img').classList.add('figure-unavailable')"><span class="pub-figure-fallback">View figure in paper</span></a></div></div>
+<div class="pub highlight"><div class="pub-info"><div class="pub-title">SCoPE VLM: Selective Context Processing for Efficient Document Navigation in Vision-Language Models</div><div class="pub-authors">Gyubeum Lim, <span class="me">Yemo Koo</span>, Vijay Krishna Madisetti</div><div class="pub-venue"><em>EACL 2026 (Main Conference)</em>, 2026 (Poster)</div><div class="pub-links"><a href="https://arxiv.org/abs/2510.21850">Paper</a><a href="https://aclanthology.org/2026.eacl-long.6/">ACL Anthology</a></div></div><div class="pub-img"><a href="https://arxiv.org/abs/2510.21850" aria-label="Read scope-vlm paper"><img src="https://arxiv.org/html/2510.21850v2/chain_of_scroll.png" alt="scope-vlm overview figure" loading="lazy" onerror="this.closest('.pub-img').classList.add('figure-unavailable')"><span class="pub-figure-fallback">View figure in paper</span></a></div></div>
+</div>
     </section>
 
   </div></main>

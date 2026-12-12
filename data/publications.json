@@ -1,15 +1,42 @@
 [
   {
     "id": "androidflux",
-    "title": "AndroidFlux: Failure Recovery in Mobile-Use Multimodal Agents",
+    "title": "AndroidFlux: Evaluating and Reward Modeling Failure Recovery Capabilities in Mobile Use Multimodal Agents",
     "authors": [
-      "Yemo Koo"
+      "Gyubeum Lim",
+      "Yemo Koo",
+      "Ghunwoo Jang",
+      "Zsolt Kira"
     ],
-    "etAl": true,
     "venue": "NeurIPS 2026 AgenticOS Workshop",
     "year": 2026,
+    "distinction": [
+      "Poster, Sydney, Australia"
+    ],
     "selected": true,
-    "links": {},
-    "abstract": "Research on failure recovery in mobile-use multimodal agents. Add the complete author list and paper links."
+    "image": "https://arxiv.org/html/2610.34384v1/androidflux_main_svg-tex.svg",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2610.34384"
+    }
+  },
+  {
+    "id": "scope-vlm",
+    "title": "SCoPE VLM: Selective Context Processing for Efficient Document Navigation in Vision-Language Models",
+    "authors": [
+      "Gyubeum Lim",
+      "Yemo Koo",
+      "Vijay Krishna Madisetti"
+    ],
+    "venue": "EACL 2026 (Main Conference)",
+    "year": 2026,
+    "distinction": [
+      "Poster"
+    ],
+    "selected": true,
+    "image": "https://arxiv.org/html/2510.21850v2/chain_of_scroll.png",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2510.21850",
+      "ACL Anthology": "https://aclanthology.org/2026.eacl-long.6/"
+    }
   }
 ]

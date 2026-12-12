@@ -21,7 +21,8 @@ function renderPub(pub, coauthors) {
   const hover = !pub.hover ? ''
     : pub.hover.endsWith('.mp4') ? `<video class="pub-hover" src="${pub.hover}" muted${pub.hoverLoop === false ? '' : ' loop'} playsinline preload="auto"></video>`
     : `<img class="pub-hover" src="${pub.hover}" alt="" loading="lazy">`;
-  const img = pub.image ? `<div class="pub-img"><img src="/${imgDir}/${pub.image}" alt="${pub.title}">${hover}</div>` : '';
+  const imageSrc = pub.image && (/^https?:\/\//.test(pub.image) || pub.image.startsWith("/")) ? pub.image : `/${imgDir}/${pub.image}`;
+  const img = pub.image ? `<div class="pub-img"><a href="${pub.links?.Paper || imageSrc}"><img src="${imageSrc}" alt="${pub.title}" loading="lazy" onerror="this.closest(\'.pub-img\').classList.add(\'figure-unavailable\')"><span class="pub-figure-fallback">View figure in paper</span></a>${hover}</div>` : '';
   const distinction = (pub.distinction || []).length > 0 ? ` (${pub.distinction.join(', ')})` : '';
   // Awards read like jonbarron.info / wenlonghuang.com: one coloured bold line each, no badge
   const honours = (pub.awards || []).map(a => `<div class="pub-award">${a}</div>`).join('');
@@ -32,7 +33,6 @@ function renderPub(pub, coauthors) {
   const absDiv = hasAbs ? `<div class="pub-abs">${pub.abstract}</div>` : '';
 
   return `<div class="pub${pub.selected ? ' highlight' : ''}">
-  ${img}
   <div class="pub-info">
     <div class="pub-title">${pub.title}</div>
     <div class="pub-authors">${renderAuthors(pub.authors, pub.equal || [], pub.dagger || [], coauthors, pub.etAl)}</div>
@@ -41,6 +41,7 @@ function renderPub(pub, coauthors) {
     <div class="pub-links">${absLink}${otherLinks}</div>
     ${absDiv}
   </div>
+  ${img}
 </div>`;
 }
 

@@ -149,3 +149,12 @@ pre code { background: none; padding: 0; }
 .hero-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:1;margin:0;font-family:'Lora',Georgia,serif;font-variant:small-caps;font-size:clamp(42px,7vw,96px);font-weight:400;letter-spacing:.045em;color:var(--accent);pointer-events:none;transition:opacity .15s}
 .hero-fallback.canvas-ready{opacity:0;visibility:hidden}
 @media(max-width:600px){.hero{min-height:96px}.hero-fallback{font-size:clamp(32px,8vw,54px)}}
+
+/* Publication figures: preserve the full diagram and place it on the right. */
+.pub-img { width: 245px; aspect-ratio: auto; mix-blend-mode: normal; background: transparent; border-radius: 6px; }
+.pub-img img { width: 100%; height: auto; max-height: 180px; object-fit: contain; }
+.pub-img a { display: block; }
+.pub-figure-fallback { display: none; padding: .65rem; text-align: center; font-size: .8rem; border: 1px solid var(--border); border-radius: 6px; }
+.pub-img.figure-unavailable img { display: none; }
+.pub-img.figure-unavailable .pub-figure-fallback { display: block; }
+@media (max-width: 600px) { .pub-img { width: 100%; max-width: 340px; } }
